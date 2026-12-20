@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gabeen1109.github.io/jejuon/sitemap.xml
